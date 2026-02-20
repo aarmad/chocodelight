@@ -1,0 +1,20 @@
+# Dépendances
+/vendor/
+
+# Fichiers de configuration sensibles
+/config/config.php
+
+# Fichiers de log et debug
+*.log
+db_dump*.txt
+
+# Uploads
+/uploads/*.jpg
+/uploads/*.png
+/uploads/*.jpeg
+/uploads/*.gif
+/uploads/*.webp
+
+# Système
+.DS_Store
+Thumbs.db
